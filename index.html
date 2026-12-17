@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio & Barbearia Vintage | Preços & Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Barbearia <span>DO ZÉ</span></a>
+      <nav>
+        <a href="#servicos">Valores</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+      <button class="btn-primary btn-small btn-wpp-geral">Chamar no WhatsApp</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">MASCULINO • FEMININO • ESTILO</span>
+      <h1>SEU VISUAL EM DIA COM QUEM ENTENDE DO ASSUNTO</h1>
+      <p>Confira nossa tabela de valores para cortes masculinos, femininos, barba e tratamentos. Garanta seu horário direto pelo WhatsApp.</p>
+      <div class="hero-buttons">
+        <a href="#servicos" class="btn-primary">Ver Tabela de Valores</a>
+        <button class="btn-secondary btn-wpp-geral">Consultar Horários Hoje</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabela de Serviços -->
+  <section id="servicos" class="services section">
+    <div class="container">
+      <div class="section-header">
+        <h2>TABELA DE VALORES</h2>
+        <p>Selecione a categoria e clique em agendar para abrir o WhatsApp</p>
+
+        <!-- Abas de Filtro -->
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-filter="todos">Todos</button>
+          <button class="tab-btn" data-filter="masculino">Masculino & Barba</button>
+          <button class="tab-btn" data-filter="feminino">Feminino</button>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Serviços Masculinos -->
+        <div class="service-card" data-category="masculino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Corte Masculino</h3>
+              <p>Corte na tesoura ou máquina com acabamento na navalha e lavagem.</p>
+            </div>
+            <span class="price">R$ 45</span>
+          </div>
+          <button class="btn-card" data-servico="Corte Masculino Degradê / Social (R$ 45)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="masculino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Barba </h3>
+              <p>Modelagem completa com toalha quente, óleo essencial e pós-barba.</p>
+            </div>
+            <span class="price">R$ 35</span>
+          </div>
+          <button class="btn-card" data-servico="Barba Terapia (R$ 35)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="masculino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Combo Corte + Barba</h3>
+              <p>O pacote completo para renovar o visual com desconto especial.</p>
+            </div>
+            <span class="price">R$ 70</span>
+          </div>
+          <button class="btn-card" data-servico="Combo Corte + Barba (R$ 70)">Agendar este serviço →</button>
+        </div>
+
+        <!-- Serviços Femininos -->
+        <div class="service-card" data-category="feminino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Corte Feminino & Finalização</h3>
+              <p>Corte personalizado (em camadas, repicado ou reto) com lavagem e secagem.</p>
+            </div>
+            <span class="price">R$ 75</span>
+          </div>
+          <button class="btn-card" data-servico="Corte Feminino & Finalização (R$ 75)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="feminino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Escova Modelada / Lisa</h3>
+              <p>Lavagem especial e escovação com proteção térmica e brilho intenso.</p>
+            </div>
+            <span class="price">R$ 55</span>
+          </div>
+          <button class="btn-card" data-servico="Escova Modelada / Lisa (R$ 55)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="feminino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Hidratação Profunda + Escova</h3>
+              <p>Reconstrução dos fios para devolver maciez, força e movimento.</p>
+            </div>
+            <span class="price">R$ 95</span>
+          </div>
+          <button class="btn-card" data-servico="Hidratação Profunda + Escova (R$ 95)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="feminino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Design de Sobrancelhas</h3>
+              <p>Modelagem com pinça ou linha respeitando o formato natural do rosto.</p>
+            </div>
+            <span class="price">R$ 30</span>
+          </div>
+          <button class="btn-card" data-servico="Design de Sobrancelhas (R$ 30)">Agendar este serviço →</button>
+        </div>
+
+        <div class="service-card" data-category="masculino">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Clube Mensal Masculino</h3>
+              <p>Corte o cabelo quantas vezes quiser durante o mês inteiro.</p>
+            </div>
+            <span class="price">R$ 120</span>
+          </div>
+          <button class="btn-card" data-servico="Plano Clube Mensal (R$ 120)">Quero assinar →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé / Localização -->
+  <footer id="localizacao" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="logo">STUDIO <span>VINTAGE</span></h3>
+        <p>Cuidado masculino e feminino com atendimento rápido e personalizado.</p>
+      </div>
+      <div>
+        <h4>Horário de Funcionamento</h4>
+        <p>Terça a Sexta: 09h às 20h</p>
+        <p>Sábado: 08h às 18h</p>
+      </div>
+      <div>
+        <h4>Onde Estamos</h4>
+        <p>Rua Alides Barcelos Afonso, Três Rios do Norte -</p>
+        <p>Jaraguá do Sul - SC</p>
+        <a href="https://google.com" target="_blank" class="map-link">Abrir no Google Maps →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Studio Vintage. Modelo demonstrativo.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
