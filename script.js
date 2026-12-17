@@ -50,3 +50,5 @@ function abrirWhatsApp(texto) {
   const url = `https://wa.me{WHATSAPP_SALAO}?text=${encodeURIComponent(texto)}`;
   window.open(url, "_blank");
 }
+
+
