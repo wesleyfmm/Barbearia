@@ -1,5 +1,5 @@
 // Número de WhatsApp do salão/barbearia (55 + DDD + Número)
-const WHATSAPP_SALAO = "5547999999999";
+const WHATSAPP_SALAO = "5547996505230";
 
 // Filtro por abas (Todos / Masculino / Feminino)
 const abasFiltro = document.querySelectorAll(".tab-btn");
