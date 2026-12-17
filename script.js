@@ -7,7 +7,6 @@ const cardsServico = document.querySelectorAll(".service-card");
 
 abasFiltro.forEach(aba => {
   aba.addEventListener("click", () => {
-    // Atualiza o visual do botão ativo
     abasFiltro.forEach(btn => btn.classList.remove("active"));
     aba.classList.add("active");
 
@@ -29,7 +28,7 @@ const botoesServico = document.querySelectorAll(".btn-card");
 botoesServico.forEach(botao => {
   botao.addEventListener("click", () => {
     const servico = botao.getAttribute("data-servico");
-    const mensagem = `Olá! Vi a tabela de valores no site e gostaria de agendar: *${servico}*. Quais horários vocês têm disponíveis?`;
+    const mensagem = "Olá! Vi a tabela de valores no site e gostaria de agendar: *" + servico + "*. Quais horários vocês têm disponíveis?";
     
     abrirWhatsApp(mensagem);
   });
@@ -47,8 +46,6 @@ botoesGerais.forEach(botao => {
 });
 
 function abrirWhatsApp(texto) {
-  const url = `https://wa.me{WHATSAPP_SALAO}?text=${encodeURIComponent(texto)}`;
+  const url = "https://whatsapp.com" + WHATSAPP_SALAO + "&text=" + encodeURIComponent(texto);
   window.open(url, "_blank");
 }
-
-
